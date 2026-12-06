@@ -1,0 +1,19 @@
+name: first_action
+
+on: push
+
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Hello from GitHub's computer!"
+      - run: pwd
+      - run: ls -la
+      - run: cat app.txt
+
+  second_job:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "I am the second job, on a different computer"
+      - run: ls -la
