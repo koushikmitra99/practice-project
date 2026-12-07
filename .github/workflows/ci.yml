@@ -10,5 +10,5 @@ jobs:
       - uses: actions/setup-python@v5        # install Python
         with:
           python-version: "3.12"
-      - run: pip install pytest              # install the test tool
+      - run: pip install pytest pandas             # install the test tool & pandas
       - run: pytest -v                       # run the tests
